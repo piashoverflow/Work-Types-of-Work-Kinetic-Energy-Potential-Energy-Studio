@@ -1,0 +1,8 @@
+{
+  "name": "Work, Types of Work, Kinetic Energy & Potential Energy Studio",
+  "description": "Interactive high-contrast physics simulation studio exploring mechanical work (W = Fs cos θ), kinetic energy and the work-energy theorem, and gravitational and elastic potential energy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
